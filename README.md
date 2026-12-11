@@ -1,70 +1,46 @@
-<div align="center">
+<h1 align="center">Ankit Das</h1>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Victor+Mono&weight=600&size=26&pause=1000&center=true&width=900&height=70&lines=Ankit+Das;Software+Engineer+%40+thesys;Building+the+open+standard+for+generative+UI" alt="Ankit Das" />
-</a>
-
-<p><em>Software Engineer at <a href="https://github.com/thesysdev">thesys</a>, building the open standard for generative UI.</em></p>
-
-<img src="https://komarev.com/ghpvc/?username=ankit-thesys&label=Profile%20views&color=2563eb&style=flat" alt="profile views" />
-
-</div>
-
----
-
-### 🔭 What I'm working on
-
-**[OpenUI](https://www.openui.com)** — a full-stack Generative UI framework: a compact streaming-first language, a React runtime with built-in component libraries, and ready-to-use chat interfaces that are **up to 67% more token-efficient than JSON**.
-
-<p>
-  <a href="https://www.openui.com"><img src="https://img.shields.io/badge/Website-openui.com-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-  <a href="https://github.com/thesysdev/openui"><img src="https://img.shields.io/badge/GitHub-thesysdev%2Fopenui-181717?style=for-the-badge&logo=github" alt="OpenUI on GitHub" /></a>
-  <a href="https://discord.com/invite/Pbv5PsqUSv"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+<p align="center">
+  Software Engineer at <a href="https://github.com/thesysdev">Thesys</a>, building <a href="https://github.com/thesysdev/openui">OpenUI</a>, the open standard for generative UI.
 </p>
 
----
-
-### 🧪 Featured work
-
-- **[TestBench](https://github.com/ankit-thesys/TestBench)** — test bench for the OpenUI SDK; consumer-app testing across OpenAI & other providers
-- **[react-simple-maps-demo](https://github.com/ankit-thesys/react-simple-maps-demo)** — interactive maps in React
-- **[charts3d](https://github.com/ankit-thesys/charts3d)** — 3D charting experiments
-
----
-
-### 🛠️ Tech stack
-
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/D3.js-F9A03C?style=for-the-badge&logo=d3dotjs&logoColor=white" alt="D3.js" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<p align="center">
+  <a href="https://github.com/FireBird1998"><img src="https://img.shields.io/badge/Personal_projects-@FireBird1998-181717?style=flat-square&logo=github" alt="Personal GitHub: FireBird1998" /></a>
+  <a href="https://linkedin.com/in/ankit-das1998"><img src="https://img.shields.io/badge/LinkedIn-ankit--das1998-0A66C2?style=flat-square" alt="LinkedIn" /></a>
+  <a href="https://x.com/AnkitDas_1998"><img src="https://img.shields.io/badge/X-@AnkitDas__1998-000000?style=flat-square&logo=x" alt="X" /></a>
 </p>
 
----
+> This is my work account. My own projects live at **[@FireBird1998](https://github.com/FireBird1998)**.
 
-### 📊 GitHub stats
+## OpenUI
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ankit-thesys&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=ankit-thesys&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top languages" />
-</div>
-
----
-
-### 🔗 Elsewhere
-
-- 🙋 Personal projects & more → **[@FireBird1998](https://github.com/FireBird1998)**
+[OpenUI](https://www.openui.com) lets a model answer with a working interface instead of a wall of text: a compact streaming language, runtimes that render it, and component libraries for the web and native apps.
 
 <p>
-  <a href="https://linkedin.com/in/ankit-das1998"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://x.com/AnkitDas_1998"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="mailto:dasankit1998.20@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://github.com/thesysdev/openui"><img src="https://img.shields.io/github/stars/thesysdev/openui?style=flat-square&label=stars&color=2563eb" alt="OpenUI stars" /></a>
+  <a href="https://www.npmjs.com/package/@openuidev/lang-core"><img src="https://img.shields.io/npm/dw/@openuidev/lang-core?style=flat-square&label=lang-core&color=2563eb" alt="lang-core weekly downloads" /></a>
+  <a href="https://www.npmjs.com/package/@openuidev/react-ui"><img src="https://img.shields.io/npm/dw/@openuidev/react-ui?style=flat-square&label=react-ui&color=2563eb" alt="react-ui weekly downloads" /></a>
+  <a href="https://github.com/thesysdev/openui/pulls?q=is%3Apr+author%3Aankit-thesys+is%3Amerged"><img src="https://img.shields.io/github/issues-search?query=repo%3Athesysdev%2Fopenui%20author%3Aankit-thesys%20is%3Apr%20is%3Amerged&style=flat-square&label=my%20merged%20PRs&color=2563eb" alt="My merged PRs" /></a>
 </p>
 
-<!--
-ankit-thesys/ankit-thesys is a ✨ special ✨ repository: this README.md appears on your GitHub profile.
--->
+I have been on the project since its second pull request and am one of its top three contributors. Some of what I built:
+
+| Area | What I did |
+|---|---|
+| **Native libraries** | Intelligent UI for [SwiftUI](https://github.com/thesysdev/openui/pull/1811) and [Jetpack Compose](https://github.com/thesysdev/openui/pull/1825), so the same model output renders as native iOS and Android screens |
+| **Component libraries** | [`@openuidev/intelligent-ui-library`](https://github.com/thesysdev/openui/pull/1653), and much of `@openuidev/react-ui` from its first components onward |
+| **Live artifacts** | The artifact system with [side panels](https://github.com/thesysdev/openui/pull/364), the [`defineArtifact()` API](https://github.com/thesysdev/openui/pull/408), and the [Sources panel](https://github.com/thesysdev/openui/pull/1703) with [inspect mode](https://github.com/thesysdev/openui/pull/1729) |
+| **Chat interface** | The [Agent Interface SDK](https://github.com/thesysdev/openui/pull/692), the ready-made chat shell for the framework |
+| **Charts** | The chart components, through a long run of performance, axis, tooltip and export work |
+| **Styling** | Theming, and the move to CSS [cascade layers](https://github.com/thesysdev/openui/pull/631) as an opt-in build |
+| **Upkeep** | Releases, CI, the CLI, and keeping the examples on current framework versions |
+
+[See every pull request →](https://github.com/thesysdev/openui/pulls?q=is%3Apr+author%3Aankit-thesys)
+
+## On my personal account
+
+- **[openui-rs](https://github.com/FireBird1998/openui-rs)**: OpenUI Lang in Rust. Parsing, streaming, validation and prompts, matching `@openuidev/lang-core` byte for byte.
+- **[splitbook](https://github.com/FireBird1998/splitbook)**: an expense-splitting app for shared groups.
+- **[payable-receipt-ocr](https://github.com/FireBird1998/payable-receipt-ocr)**: receipt OCR that runs locally, grades its own evidence, and never saves without a person confirming.
+
+More at **[github.com/FireBird1998](https://github.com/FireBird1998)**.
